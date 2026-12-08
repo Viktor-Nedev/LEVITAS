@@ -1,0 +1,226 @@
+{
+ "spring": {
+  "E_MPa": 1800.0,
+  "nu": 0.38,
+  "nodes": 130627,
+  "tets": 73335,
+  "stretch_mm": 2.5,
+  "force_N": 3.302,
+  "k_N_per_mm": 1.321,
+  "vm_max_MPa": 6.77,
+  "vm_p99_MPa": 5.59,
+  "vm_max_at": [
+   1.64,
+   58.04,
+   3.53
+  ],
+  "vm_at_7mm_MPa": 18.9,
+  "force_at_7mm_N": 9.25,
+  "color_max_MPa": 5.82
+ },
+ "frame": {
+  "E_MPa": 1800.0,
+  "nu": 0.38,
+  "nodes": 123498,
+  "tets": 75164,
+  "load_W_N": 19.62,
+  "hanger_T_N": 31.32,
+  "spring_N": 3.9,
+  "reaction": [
+   -0.0,
+   0.0,
+   19.62
+  ],
+  "vm_max_MPa": 4.07,
+  "vm_p99_MPa": 2.75,
+  "vm_max_at": [
+   -4.07,
+   3.07,
+   77.0
+  ],
+  "hub_dz_mm": -0.4717,
+  "platform_sink_mm": 0.943,
+  "u_max_mm": 0.8843,
+  "color_max_MPa": 2.82,
+  "sz_tension_max_MPa": 3.23,
+  "sz_tension_max_at": [
+   46.98,
+   18.16,
+   9.54
+  ],
+  "sz_compression_max_MPa": -3.84,
+  "sz_compression_max_at": [
+   32.96,
+   14.11,
+   34.71
+  ],
+  "principal_at_vm_max_MPa": [
+   -0.22,
+   0.46,
+   4.15
+  ],
+  "sz_color_range_MPa": 3.5,
+  "revision": "B (knee fillet r8)"
+ },
+ "frame_revA": {
+  "E_MPa": 1800.0,
+  "nu": 0.38,
+  "nodes": 122943,
+  "tets": 74811,
+  "load_W_N": 19.62,
+  "hanger_T_N": 31.32,
+  "spring_N": 3.9,
+  "reaction": [
+   0.0,
+   0.0,
+   19.62
+  ],
+  "vm_max_MPa": 5.14,
+  "vm_p99_MPa": 2.73,
+  "vm_max_at": [
+   33.18,
+   14.54,
+   35.6
+  ],
+  "hub_dz_mm": -0.4764,
+  "platform_sink_mm": 0.953,
+  "u_max_mm": 0.8936,
+  "color_max_MPa": 2.78,
+  "sz_tension_max_MPa": 3.27,
+  "sz_tension_max_at": [
+   39.22,
+   31.61,
+   9.54
+  ],
+  "sz_compression_max_MPa": -5.93,
+  "sz_compression_max_at": [
+   34.18,
+   12.8,
+   35.6
+  ],
+  "principal_at_vm_max_MPa": [
+   -6.71,
+   -1.86,
+   -1.33
+  ],
+  "sz_color_range_MPa": 3.5,
+  "revision": "A (sharp inner knee)"
+ },
+ "knee_vs_revision": {
+  "A": {
+   "knee": {
+    "vm": 5.14,
+    "at_u_t_z": [
+     36.0,
+     -4.0,
+     35.6
+    ],
+    "principal": [
+     -6.71,
+     -1.86,
+     -1.33
+    ],
+    "dominant_dir_z": 0.92,
+    "sz_min": -5.93,
+    "sz_max": 1.08
+   },
+   "hub": {
+    "vm": 4.13,
+    "at_u_t_z": [
+     -2.0,
+     4.7,
+     77.0
+    ],
+    "principal": [
+     -0.25,
+     0.41,
+     4.17
+    ],
+    "dominant_dir_z": 0.29,
+    "sz_min": -1.65,
+    "sz_max": 1.41
+   },
+   "root": {
+    "vm": 3.58,
+    "at_u_t_z": [
+     36.2,
+     7.8,
+     9.5
+    ],
+    "principal": [
+     -3.88,
+     -0.36,
+     -0.25
+    ],
+    "dominant_dir_z": 0.97,
+    "sz_min": -3.69,
+    "sz_max": 3.27
+   }
+  },
+  "B": {
+   "knee": {
+    "vm": 3.89,
+    "at_u_t_z": [
+     35.4,
+     -7.0,
+     35.3
+    ],
+    "principal": [
+     -4.07,
+     -0.29,
+     -0.08
+    ],
+    "dominant_dir_z": 0.93,
+    "sz_min": -3.84,
+    "sz_max": 1.04
+   },
+   "hub": {
+    "vm": 4.07,
+    "at_u_t_z": [
+     -2.0,
+     4.7,
+     77.0
+    ],
+    "principal": [
+     -0.22,
+     0.46,
+     4.15
+    ],
+    "dominant_dir_z": 0.28,
+    "sz_min": -1.61,
+    "sz_max": 1.46
+   },
+   "root": {
+    "vm": 3.66,
+    "at_u_t_z": [
+     36.1,
+     -7.4,
+     9.6
+    ],
+    "principal": [
+     -3.87,
+     -0.33,
+     -0.09
+    ],
+    "dominant_dir_z": 0.97,
+    "sz_min": -3.77,
+    "sz_max": 3.23
+   }
+  }
+ },
+ "notes": "E = 1.8 GPa (printed PETG, conservative). Frame mesh h = 2.0 mm for both revisions. Rev A has a sharp re-entrant inner knee: its peak is mesh dependent (4.67 MPa at h = 2.2, 5.14-5.26 MPa in two h = 2.0 meshes), a stress singularity. Rev B adds an r = 8 mm KneeFillet: knee peak 3.89 MPa (-24 %), across-layer compression 5.93 -> 3.84 MPa (-35 %); the global peak moves to the hub seat (4.07 MPa, along the layers). Layer-stress render (11) uses frame_sz_vis.ply = frame_sz.ply recoloured to +-2.5 MPa (recolor_sz.py). knee_vs_revision is produced by fea_knee_compare.py from the two CalculiX results.",
+ "limits_estimate": {
+  "rated_load_kg": 2.0,
+  "tilt_stability_lost_kg": [
+   6.9,
+   8.2
+  ],
+  "tilt_note": "restoring 1.5*k*r^2 = 4950-5850 N mm/rad (k = 1.32-1.56 N/mm, r = 50 mm) vs overturning W * 73 mm",
+  "springs_slack_kg": 8.5,
+  "slack_note": "sink c = 0.943 mm / 31.3 N = 0.030 mm/N (linear FEA); s = c (W + 3 k (2.5 - s)) reaches the 2.5 mm preload",
+  "first_layer_separation_kg": 18,
+  "layer_note": "max across-layer tension 3.23 MPa at T = 31.3 N scales with T = W + 11.7 N; PETG interlayer strength taken as 20 MPa",
+  "petg_yield_in_plane_kg": 38,
+  "yield_note": "global peak 4.07 MPa (along layers) scaled to 50 MPa"
+ }
+}
